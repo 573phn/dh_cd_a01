@@ -1,0 +1,345 @@
+{
+    "blocks": [
+        {
+            "id": "5039ab8f-f37e-47a2-b255-926a38b5f3db",
+            "yearOfStudy": 3,
+            "specializationId": null,
+            "specializationTitleEn": null,
+            "specializationTitleNl": null,
+            "programCode": "MILET18",
+            "programTitleEn": "Minor Arctic and Antarctic Studies",
+            "programTitleNl": "Minor Arctische en Antarctische Studies",
+            "programId": "bdf7fe64-2d88-4b7d-afeb-bd254fa569d8",
+            "programOfficial": true,
+            "remarksEn": "",
+            "remarksNl": "1.\tDrie vakken samen uit hetzelfde blok vormen een minorpakket van 15 EC met voltijd studielast. \n2.\tDeelname aan de collegeserie Bewoners van de Poolgebieden of Exploitatie van de Poolgebieden is verplicht voor het volgen van de andere vakken.\n3.\tVakken kunnen ook gevolgd worden in de vrije ruimte.\n4.\tIn de cursus Wetenschap in de Poolgebieden zitten enkele lange dagen als de studenten hun onderzoek presenteren.\n5. Voor meer informatie over de minor kunt u op bovenstaande link klikken of contact opnemen met de coördinator via email: arctisch@rug.nl.",
+            "entries": [
+                {
+                    "id": "8befe996-474f-4d68-8654-9e1c2250eee8",
+                    "type": "REQUIRED",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": null,
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "f09f407c-85f7-4bff-8816-0913a8fc6322",
+                        "course": {
+                            "id": "3e0141e3-8b15-4f90-a12d-6a3e0aff0efd",
+                            "code": "LGX231B05",
+                            "titleEn": "Exploitation of Polar areas",
+                            "titleNl": "Exploitation of Polar areas",
+                            "hours": 4,
+                            "credits": 5.00,
+                            "draft": false
+                        },
+                        "offeringCode": "LGX231B05.2025-2026.1",
+                        "language": [
+                            "ENGLISH"
+                        ],
+                        "term": {
+                            "id": "81e2f99c-fd39-4510-b210-89de47ddbdde",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1B"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                11,
+                                10
+                            ],
+                            "endDate": [
+                                2026,
+                                2,
+                                1
+                            ],
+                            "nameEn": "Semester 1b",
+                            "nameNl": "Semester 1b",
+                            "code": "TERM1B",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                },
+                {
+                    "id": "2062261c-789a-4949-bb3c-2d8f7943d753",
+                    "type": "OPTIONAL",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": null,
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "7f29c7ba-e7ad-414a-b115-93c3ed2cc325",
+                        "course": {
+                            "id": "8ed11047-6039-4daa-8a80-2b83ebc92578",
+                            "code": "LGX230B05",
+                            "titleEn": "Science in Polar areas II",
+                            "titleNl": "Science in Polar areas II",
+                            "hours": 6,
+                            "credits": 5.00,
+                            "draft": false
+                        },
+                        "offeringCode": "LGX230B05.2025-2026.1",
+                        "language": [
+                            "ENGLISH"
+                        ],
+                        "term": {
+                            "id": "81e2f99c-fd39-4510-b210-89de47ddbdde",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1B"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                11,
+                                10
+                            ],
+                            "endDate": [
+                                2026,
+                                2,
+                                1
+                            ],
+                            "nameEn": "Semester 1b",
+                            "nameNl": "Semester 1b",
+                            "code": "TERM1B",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                },
+                {
+                    "id": "6768f88a-8eb1-412b-b020-807844064627",
+                    "type": "OPTIONAL",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": null,
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "7d513e0f-c51c-4d6d-9b9a-c3b0f162045c",
+                        "course": {
+                            "id": "29f271d1-5862-4a88-ae1c-0cf66e02f388",
+                            "code": "LGX232B05",
+                            "titleEn": "Discoveries in Polar areas",
+                            "titleNl": "Discoveries in Polar areas",
+                            "hours": 6,
+                            "credits": 5.00,
+                            "draft": false
+                        },
+                        "offeringCode": "LGX232B05.2025-2026.1",
+                        "language": [
+                            "ENGLISH"
+                        ],
+                        "term": {
+                            "id": "81e2f99c-fd39-4510-b210-89de47ddbdde",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1B"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                11,
+                                10
+                            ],
+                            "endDate": [
+                                2026,
+                                2,
+                                1
+                            ],
+                            "nameEn": "Semester 1b",
+                            "nameNl": "Semester 1b",
+                            "code": "TERM1B",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                },
+                {
+                    "id": "99b21905-d199-4233-80b5-45a3e63bb2e2",
+                    "type": "REQUIRED",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": null,
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "3a498c62-d528-4a1c-add8-06dbe8c8f0db",
+                        "course": {
+                            "id": "71b9a541-3fdc-4ca0-a969-f0f50e2a8ea2",
+                            "code": "LGX228B05",
+                            "titleEn": "Inhabitants of Polar areas",
+                            "titleNl": "Inhabitants of Polar areas",
+                            "hours": 4,
+                            "credits": 5.00,
+                            "draft": false
+                        },
+                        "offeringCode": "LGX228B05.2025-2026.1",
+                        "language": [
+                            "ENGLISH"
+                        ],
+                        "term": {
+                            "id": "f5206bef-1219-4c39-b46b-478fb3d8e2dd",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1A"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                9,
+                                1
+                            ],
+                            "endDate": [
+                                2025,
+                                11,
+                                9
+                            ],
+                            "nameEn": "Semester 1a",
+                            "nameNl": "Semester 1a",
+                            "code": "TERM1A",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                },
+                {
+                    "id": "fc64b827-0d30-41df-ac4f-2d594c35e2f8",
+                    "type": "OPTIONAL",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": null,
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "18ed089b-1de8-4d6f-bd02-f33f5f408517",
+                        "course": {
+                            "id": "b0a847ed-0295-4091-a3c8-0c8c33d1d840",
+                            "code": "LGX227B05",
+                            "titleEn": "Life in Polar areas",
+                            "titleNl": "Life in Polar areas",
+                            "hours": 6,
+                            "credits": 5.00,
+                            "draft": false
+                        },
+                        "offeringCode": "LGX227B05.2025-2026.1",
+                        "language": [
+                            "ENGLISH"
+                        ],
+                        "term": {
+                            "id": "f5206bef-1219-4c39-b46b-478fb3d8e2dd",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1A"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                9,
+                                1
+                            ],
+                            "endDate": [
+                                2025,
+                                11,
+                                9
+                            ],
+                            "nameEn": "Semester 1a",
+                            "nameNl": "Semester 1a",
+                            "code": "TERM1A",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                },
+                {
+                    "id": "1e8f2c6a-bad7-4021-88e1-5ad7e6186593",
+                    "type": "OPTIONAL",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": null,
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "4f517f8e-40a5-4ecf-b6be-0c1f417d3186",
+                        "course": {
+                            "id": "bd637321-2c7b-4e64-91b3-540044d3b7b9",
+                            "code": "LGX229B05",
+                            "titleEn": "Science in Polar areas I",
+                            "titleNl": "Science in Polar areas I",
+                            "hours": 6,
+                            "credits": 5.00,
+                            "draft": false
+                        },
+                        "offeringCode": "LGX229B05.2025-2026.1",
+                        "language": [
+                            "ENGLISH"
+                        ],
+                        "term": {
+                            "id": "f5206bef-1219-4c39-b46b-478fb3d8e2dd",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1A"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                9,
+                                1
+                            ],
+                            "endDate": [
+                                2025,
+                                11,
+                                9
+                            ],
+                            "nameEn": "Semester 1a",
+                            "nameNl": "Semester 1a",
+                            "code": "TERM1A",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                }
+            ],
+            "sortIndex": 0
+        }
+    ]
+}

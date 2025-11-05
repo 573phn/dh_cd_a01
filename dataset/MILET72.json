@@ -1,0 +1,183 @@
+{
+    "blocks": [
+        {
+            "id": "4cee79e2-b325-4d32-a2d7-2ea3debb0828",
+            "yearOfStudy": 3,
+            "specializationId": null,
+            "specializationTitleEn": null,
+            "specializationTitleNl": null,
+            "programCode": "MILET72",
+            "programTitleEn": "Minor The Frisia region",
+            "programTitleNl": "Minor The Frisia Region",
+            "programId": "bb85077e-83ff-4c08-88dc-c725e8289754",
+            "programOfficial": false,
+            "remarksEn": null,
+            "remarksNl": null,
+            "entries": [
+                {
+                    "id": "6a9ade71-1ba4-42f8-8939-22e8856573a6",
+                    "type": "REQUIRED",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": null,
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "270b029b-d40c-4c93-b8bb-1023eb015115",
+                        "course": {
+                            "id": "05cb469e-b903-4026-ac4b-9a669107addd",
+                            "code": "LHF064B10",
+                            "titleEn": "Societies in Frisia",
+                            "titleNl": "Samenlevingen in Frisia",
+                            "hours": 2,
+                            "credits": 10.00,
+                            "draft": false
+                        },
+                        "offeringCode": "LHF064B10.2025-2026.1",
+                        "language": [
+                            "ENGLISH"
+                        ],
+                        "term": {
+                            "id": "8dc45cc3-7830-4f50-95ce-ee7a515927fe",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                9,
+                                1
+                            ],
+                            "endDate": [
+                                2026,
+                                2,
+                                1
+                            ],
+                            "nameEn": "Semester 1",
+                            "nameNl": "Semester 1",
+                            "code": "TERM1",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                },
+                {
+                    "id": "4a9c96c1-b2ef-448a-8d2c-8101657776bb",
+                    "type": "REQUIRED",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": null,
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "38162606-c037-4f12-998f-a3c2dca63628",
+                        "course": {
+                            "id": "3b721f59-4574-4013-b224-f13a7756fe51",
+                            "code": "LHF065B10",
+                            "titleEn": "Voices in Frisia",
+                            "titleNl": "Stemmen in Frisia",
+                            "hours": 2,
+                            "credits": 10.00,
+                            "draft": false
+                        },
+                        "offeringCode": "LHF065B10.2025-2026.1",
+                        "language": [
+                            "ENGLISH"
+                        ],
+                        "term": {
+                            "id": "8dc45cc3-7830-4f50-95ce-ee7a515927fe",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                9,
+                                1
+                            ],
+                            "endDate": [
+                                2026,
+                                2,
+                                1
+                            ],
+                            "nameEn": "Semester 1",
+                            "nameNl": "Semester 1",
+                            "code": "TERM1",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                },
+                {
+                    "id": "690784d8-dfcf-47bf-9027-3fcf0bb4ee39",
+                    "type": "REQUIRED",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": null,
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "abf38a78-d295-4644-a7db-e52f28273c8e",
+                        "course": {
+                            "id": "e63ff209-1e57-4844-bf74-bcb37bb75e2c",
+                            "code": "LHF063B10",
+                            "titleEn": "Landscapes in Frisia",
+                            "titleNl": "Landschappen in Frisia",
+                            "hours": 2,
+                            "credits": 10.00,
+                            "draft": false
+                        },
+                        "offeringCode": "LHF063B10.2025-2026.1",
+                        "language": [
+                            "ENGLISH"
+                        ],
+                        "term": {
+                            "id": "8dc45cc3-7830-4f50-95ce-ee7a515927fe",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                9,
+                                1
+                            ],
+                            "endDate": [
+                                2026,
+                                2,
+                                1
+                            ],
+                            "nameEn": "Semester 1",
+                            "nameNl": "Semester 1",
+                            "code": "TERM1",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                }
+            ],
+            "sortIndex": 0
+        }
+    ]
+}

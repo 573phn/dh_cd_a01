@@ -1,0 +1,616 @@
+{
+    "blocks": [
+        {
+            "id": "ab3853b9-368f-4da0-b71a-afbbcc0d421b",
+            "yearOfStudy": 0,
+            "specializationId": null,
+            "specializationTitleEn": null,
+            "specializationTitleNl": null,
+            "programCode": "MILET71",
+            "programTitleEn": "Minor Going Dutch: Culture and Society of the Netherlands",
+            "programTitleNl": "",
+            "programId": "9ed4e729-48cd-422d-9d7e-1b28af0d4b14",
+            "programOfficial": false,
+            "remarksEn": "",
+            "remarksNl": "",
+            "entries": [
+                {
+                    "id": "78c57651-a0bd-4083-9e29-8eb8e8470dad",
+                    "type": "REQUIRED",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": null,
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "f259e087-1456-4034-965f-80b15ce6f74a",
+                        "course": {
+                            "id": "87f24c3c-8299-4beb-9839-49364d77b04d",
+                            "code": "LBU048B05",
+                            "titleEn": "Race and Region in Dutch Culture",
+                            "titleNl": "Race and Region in Dutch Culture",
+                            "hours": 2,
+                            "credits": 5.00,
+                            "draft": false
+                        },
+                        "offeringCode": "LBU048B05.2025-2026.99",
+                        "language": [
+                            "ENGLISH"
+                        ],
+                        "term": {
+                            "id": "81e2f99c-fd39-4510-b210-89de47ddbdde",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1B"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                11,
+                                10
+                            ],
+                            "endDate": [
+                                2026,
+                                2,
+                                1
+                            ],
+                            "nameEn": "Semester 1b",
+                            "nameNl": "Semester 1b",
+                            "code": "TERM1B",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                },
+                {
+                    "id": "a81fed80-6432-4965-b200-fafee7eef940",
+                    "type": "REQUIRED",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": null,
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "736a296b-cfdb-43f0-a40d-4bcb628d0077",
+                        "course": {
+                            "id": "e5150c08-a97e-4d47-b2ee-576b750bbb5b",
+                            "code": "LBU059B05",
+                            "titleEn": "Dutch Literature 1000-Present",
+                            "titleNl": "Nederlandse literatuur 1000-heden",
+                            "hours": 2,
+                            "credits": 5.00,
+                            "draft": false
+                        },
+                        "offeringCode": "LBU059B05.2025-2026.1",
+                        "language": [
+                            "ENGLISH"
+                        ],
+                        "term": {
+                            "id": "8dc45cc3-7830-4f50-95ce-ee7a515927fe",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                9,
+                                1
+                            ],
+                            "endDate": [
+                                2026,
+                                2,
+                                1
+                            ],
+                            "nameEn": "Semester 1",
+                            "nameNl": "Semester 1",
+                            "code": "TERM1",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                },
+                {
+                    "id": "7d6e00fc-e91a-4293-adf0-9090e627696f",
+                    "type": "OPTIONAL",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": null,
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "c13ccc97-3d0f-4449-a410-7f4ec65ab9f9",
+                        "course": {
+                            "id": "cc01d059-a3c4-4c8d-a6d2-8a08bfa6d003",
+                            "code": "LEU166B10",
+                            "titleEn": "Dutch 3 (B2+)",
+                            "titleNl": "Nederlands 3 (B2+)",
+                            "hours": 4,
+                            "credits": 10.00,
+                            "draft": false
+                        },
+                        "offeringCode": "LEU166B10.2025-2026.1",
+                        "language": [
+                            "DUTCH"
+                        ],
+                        "term": {
+                            "id": "8dc45cc3-7830-4f50-95ce-ee7a515927fe",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                9,
+                                1
+                            ],
+                            "endDate": [
+                                2026,
+                                2,
+                                1
+                            ],
+                            "nameEn": "Semester 1",
+                            "nameNl": "Semester 1",
+                            "code": "TERM1",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                },
+                {
+                    "id": "25a95e19-fcd1-4cbc-a9d3-7c847bda01cf",
+                    "type": "OPTIONAL",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": null,
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "8b4adee8-543c-4068-b0a8-217ac757d4bb",
+                        "course": {
+                            "id": "4037abf7-74ec-442e-845b-a896019257b5",
+                            "code": "LEU076P10",
+                            "titleEn": "Dutch 1 (A2+)",
+                            "titleNl": "Nederlands 1 (A2+)",
+                            "hours": 4,
+                            "credits": 10.00,
+                            "draft": false
+                        },
+                        "offeringCode": "LEU076P10.2025-2026.1",
+                        "language": [
+                            "DUTCH"
+                        ],
+                        "term": {
+                            "id": "8dc45cc3-7830-4f50-95ce-ee7a515927fe",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                9,
+                                1
+                            ],
+                            "endDate": [
+                                2026,
+                                2,
+                                1
+                            ],
+                            "nameEn": "Semester 1",
+                            "nameNl": "Semester 1",
+                            "code": "TERM1",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                },
+                {
+                    "id": "9f43c7f5-147f-4031-9d1a-0721787e9b62",
+                    "type": "OPTION_GROUP",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": "Students with language proficiency exemptions",
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "9ea768f3-f938-4ee4-a4a4-1a83b5d71acc",
+                        "course": {
+                            "id": "4fc6ddf1-aba1-4ca9-8445-f0dda4768ab8",
+                            "code": "LKX043B05",
+                            "titleEn": "Cultural Heritage in Art, Arch. and Landscape",
+                            "titleNl": "Cultural Heritage in Art, Arch. and Landscape",
+                            "hours": 4,
+                            "credits": 5.00,
+                            "draft": false
+                        },
+                        "offeringCode": "LKX043B05.2025-2026.1",
+                        "language": [
+                            "ENGLISH"
+                        ],
+                        "term": {
+                            "id": "f5206bef-1219-4c39-b46b-478fb3d8e2dd",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1A"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                9,
+                                1
+                            ],
+                            "endDate": [
+                                2025,
+                                11,
+                                9
+                            ],
+                            "nameEn": "Semester 1a",
+                            "nameNl": "Semester 1a",
+                            "code": "TERM1A",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                },
+                {
+                    "id": "8db1285d-24db-4077-8c2e-723b7591e18f",
+                    "type": "OPTION_GROUP",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": "Students with language proficiency exemptions",
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "dce54296-6fb9-447d-9dba-a055f8ab188f",
+                        "course": {
+                            "id": "67a6e885-ae95-43ae-afbc-500e98e29181",
+                            "code": "LPX066B10",
+                            "titleEn": "The Archaeology of Social Complexity and Connectivity",
+                            "titleNl": "De archeologie van sociale complexiteit en connectiviteit ",
+                            "hours": -1,
+                            "credits": 10.00,
+                            "draft": false
+                        },
+                        "offeringCode": "LPX066B10.2025-2026.1",
+                        "language": [
+                            "ENGLISH",
+                            "DUTCH"
+                        ],
+                        "term": {
+                            "id": "8dc45cc3-7830-4f50-95ce-ee7a515927fe",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                9,
+                                1
+                            ],
+                            "endDate": [
+                                2026,
+                                2,
+                                1
+                            ],
+                            "nameEn": "Semester 1",
+                            "nameNl": "Semester 1",
+                            "code": "TERM1",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                },
+                {
+                    "id": "b0956994-fcca-4218-b714-0cd446c4ae30",
+                    "type": "OPTIONAL",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": null,
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "9541ff03-758d-46ba-8d38-43a199e889c6",
+                        "course": {
+                            "id": "ccedac2a-9f64-4478-9d68-dcbbc74ea60c",
+                            "code": "LEU021X10",
+                            "titleEn": "Dutch 2 (B1+)",
+                            "titleNl": "Nederlands 2 (B1+)",
+                            "hours": 4,
+                            "credits": 10.00,
+                            "draft": false
+                        },
+                        "offeringCode": "LEU021X10.2025-2026.1",
+                        "language": [
+                            "DUTCH"
+                        ],
+                        "term": {
+                            "id": "8dc45cc3-7830-4f50-95ce-ee7a515927fe",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                9,
+                                1
+                            ],
+                            "endDate": [
+                                2026,
+                                2,
+                                1
+                            ],
+                            "nameEn": "Semester 1",
+                            "nameNl": "Semester 1",
+                            "code": "TERM1",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                },
+                {
+                    "id": "372602d3-2c39-4e2e-b32f-1b49854e9423",
+                    "type": "OPTION_GROUP",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": "Students with language proficiency exemptions",
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "b69aef40-133a-4fbd-81dc-fa871278a964",
+                        "course": {
+                            "id": "a4727d4c-3f8b-4bde-baf1-af6bfeb971f5",
+                            "code": "LKX025B05",
+                            "titleEn": "Designed Landscapes 1800-present",
+                            "titleNl": "Designed Landscapes 1800-present",
+                            "hours": 4,
+                            "credits": 5.00,
+                            "draft": false
+                        },
+                        "offeringCode": "LKX025B05.2025-2026.1",
+                        "language": [
+                            "ENGLISH"
+                        ],
+                        "term": {
+                            "id": "81e2f99c-fd39-4510-b210-89de47ddbdde",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1B"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                11,
+                                10
+                            ],
+                            "endDate": [
+                                2026,
+                                2,
+                                1
+                            ],
+                            "nameEn": "Semester 1b",
+                            "nameNl": "Semester 1b",
+                            "code": "TERM1B",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                },
+                {
+                    "id": "9207b80f-4255-4369-addb-b5c0ed176f0e",
+                    "type": "REQUIRED",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": null,
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "8bd4651d-319c-40a6-aa3e-3cab246782e4",
+                        "course": {
+                            "id": "5d794046-a64d-4ec3-bf8c-1e42bac91bad",
+                            "code": "LBU039B05",
+                            "titleEn": "Dutch Society 1000-Present",
+                            "titleNl": "Dutch Society 1000-Present",
+                            "hours": 2,
+                            "credits": 5.00,
+                            "draft": false
+                        },
+                        "offeringCode": "LBU039B05.2025-2026.1",
+                        "language": [
+                            "ENGLISH"
+                        ],
+                        "term": {
+                            "id": "f5206bef-1219-4c39-b46b-478fb3d8e2dd",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1A"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                9,
+                                1
+                            ],
+                            "endDate": [
+                                2025,
+                                11,
+                                9
+                            ],
+                            "nameEn": "Semester 1a",
+                            "nameNl": "Semester 1a",
+                            "code": "TERM1A",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                },
+                {
+                    "id": "72c63cf0-8215-4ad6-970b-26bac5591638",
+                    "type": "OPTION_GROUP",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": "Students with language proficiency exemptions",
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "a3ce5015-2cf4-40e1-8dce-ed9af482588f",
+                        "course": {
+                            "id": "189a08bc-94ba-43b9-95ad-c5c8eecd15e4",
+                            "code": "LPX024P05",
+                            "titleEn": "Introduction to Dutch Prehistory",
+                            "titleNl": "Inleiding Prehistorie van Nederland",
+                            "hours": 4,
+                            "credits": 5.00,
+                            "draft": false
+                        },
+                        "offeringCode": "LPX024P05.2025-2026.1",
+                        "language": [
+                            "DUTCH"
+                        ],
+                        "term": {
+                            "id": "f5206bef-1219-4c39-b46b-478fb3d8e2dd",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1A"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                9,
+                                1
+                            ],
+                            "endDate": [
+                                2025,
+                                11,
+                                9
+                            ],
+                            "nameEn": "Semester 1a",
+                            "nameNl": "Semester 1a",
+                            "code": "TERM1A",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                },
+                {
+                    "id": "88decf96-dc16-461a-88c0-0a71f73179e1",
+                    "type": "REQUIRED",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": null,
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "7295e4cb-1486-43ec-aea8-f395513fcc91",
+                        "course": {
+                            "id": "6f03b6c0-146d-401e-b59f-aaaa0fd251ea",
+                            "code": "LBU058B05",
+                            "titleEn": "Dutch Dynamics: Current topics ",
+                            "titleNl": "Nederlandse dynamiek: Actueel onderzoek",
+                            "hours": 2,
+                            "credits": 5.00,
+                            "draft": false
+                        },
+                        "offeringCode": "LBU058B05.2025-2026.1",
+                        "language": [
+                            "ENGLISH"
+                        ],
+                        "term": {
+                            "id": "8dc45cc3-7830-4f50-95ce-ee7a515927fe",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                9,
+                                1
+                            ],
+                            "endDate": [
+                                2026,
+                                2,
+                                1
+                            ],
+                            "nameEn": "Semester 1",
+                            "nameNl": "Semester 1",
+                            "code": "TERM1",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                }
+            ],
+            "sortIndex": 0
+        }
+    ]
+}

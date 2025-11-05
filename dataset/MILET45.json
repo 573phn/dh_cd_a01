@@ -1,0 +1,291 @@
+{
+    "blocks": [
+        {
+            "id": "24b5ed21-93a5-42b1-a2a2-42ef28390f03",
+            "yearOfStudy": 0,
+            "specializationId": null,
+            "specializationTitleEn": null,
+            "specializationTitleNl": null,
+            "programCode": "MILET45",
+            "programTitleEn": "Minor Art and Religion",
+            "programTitleNl": "Minor Art and Religion",
+            "programId": "6183c480-87a2-4352-b8d0-b052bde93cdb",
+            "programOfficial": true,
+            "remarksEn": null,
+            "remarksNl": null,
+            "entries": [
+                {
+                    "id": "95dfbe88-066c-48eb-9a1f-c9fca92aecd4",
+                    "type": "REQUIRED",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": null,
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "65c8408f-b08c-4e8e-b8ed-388c2ea9165d",
+                        "course": {
+                            "id": "e6644b0e-805e-4416-95ec-23579f084f74",
+                            "code": "LKX017P05",
+                            "titleEn": "Beyond Antiquity: Architecture 400-1400",
+                            "titleNl": "Beyond Antiquity: Architecture 400-1400",
+                            "hours": 4,
+                            "credits": 5.00,
+                            "draft": false
+                        },
+                        "offeringCode": "LKX017P05.2025-2026.1",
+                        "language": [
+                            "ENGLISH"
+                        ],
+                        "term": {
+                            "id": "f5206bef-1219-4c39-b46b-478fb3d8e2dd",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1A"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                9,
+                                1
+                            ],
+                            "endDate": [
+                                2025,
+                                11,
+                                9
+                            ],
+                            "nameEn": "Semester 1a",
+                            "nameNl": "Semester 1a",
+                            "code": "TERM1A",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                },
+                {
+                    "id": "95c1c0d4-ab72-4a20-a0c3-43e51ba61242",
+                    "type": "REQUIRED",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": null,
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "ae1420b5-5a8c-42ca-ba1e-3579907d3b8a",
+                        "course": {
+                            "id": "56ca87eb-ccc3-4cb0-bad8-b1fd0d9395c5",
+                            "code": "LKX018P05",
+                            "titleEn": "Beyond Antiquity: Visual Arts 400-1400",
+                            "titleNl": "Beyond Antiquity: Visual Arts 400-1400",
+                            "hours": 4,
+                            "credits": 5.00,
+                            "draft": false
+                        },
+                        "offeringCode": "LKX018P05.2025-2026.1",
+                        "language": [
+                            "ENGLISH"
+                        ],
+                        "term": {
+                            "id": "f5206bef-1219-4c39-b46b-478fb3d8e2dd",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1A"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                9,
+                                1
+                            ],
+                            "endDate": [
+                                2025,
+                                11,
+                                9
+                            ],
+                            "nameEn": "Semester 1a",
+                            "nameNl": "Semester 1a",
+                            "code": "TERM1A",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                },
+                {
+                    "id": "658f6a8a-c641-4a17-a3f7-38cd6a4eef93",
+                    "type": "REQUIRED",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": null,
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "05535b99-1a92-436e-bcb2-35ff2a3a92a7",
+                        "course": {
+                            "id": "7b477df4-a6e3-4a05-befd-bd6983a77974",
+                            "code": "LKX039B05",
+                            "titleEn": "Multimedia Scripture",
+                            "titleNl": "Multimedia Scripture",
+                            "hours": 4,
+                            "credits": 5.00,
+                            "draft": false
+                        },
+                        "offeringCode": "LKX039B05.2025-2026.1",
+                        "language": [
+                            "ENGLISH"
+                        ],
+                        "term": {
+                            "id": "f5206bef-1219-4c39-b46b-478fb3d8e2dd",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1A"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                9,
+                                1
+                            ],
+                            "endDate": [
+                                2025,
+                                11,
+                                9
+                            ],
+                            "nameEn": "Semester 1a",
+                            "nameNl": "Semester 1a",
+                            "code": "TERM1A",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                },
+                {
+                    "id": "de42f077-5cc5-4ab9-a885-7c302500b063",
+                    "type": "OPTION_GROUP",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": "A",
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "29bda7e4-9183-4620-b79c-099a07e65bbd",
+                        "course": {
+                            "id": "de40993d-7844-415c-a3a5-c0a1f0b8cc64",
+                            "code": "THMIN-RSP",
+                            "titleEn": "Religion, Space and Place",
+                            "titleNl": "Religion, Space and Place",
+                            "hours": 6,
+                            "credits": 7.50,
+                            "draft": false
+                        },
+                        "offeringCode": "THMIN-RSP.2025-2026.1",
+                        "language": [
+                            "ENGLISH"
+                        ],
+                        "term": {
+                            "id": "81e2f99c-fd39-4510-b210-89de47ddbdde",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1B"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                11,
+                                10
+                            ],
+                            "endDate": [
+                                2026,
+                                2,
+                                1
+                            ],
+                            "nameEn": "Semester 1b",
+                            "nameNl": "Semester 1b",
+                            "code": "TERM1B",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                },
+                {
+                    "id": "a51a8b7f-35b9-43fa-85e2-5296b70651ed",
+                    "type": "OPTION_GROUP",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": "A",
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "fb77dada-bcd7-4561-bf3d-a66295c74e19",
+                        "course": {
+                            "id": "38af8951-47dd-4f5c-a3a8-c27c6e99602c",
+                            "code": "THMIN-TSI",
+                            "titleEn": "The Sacred Image",
+                            "titleNl": "The Sacred Image",
+                            "hours": -1,
+                            "credits": 7.50,
+                            "draft": false
+                        },
+                        "offeringCode": "THMIN-TSI.2025-2026.1",
+                        "language": [
+                            "ENGLISH"
+                        ],
+                        "term": {
+                            "id": "81e2f99c-fd39-4510-b210-89de47ddbdde",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1B"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                11,
+                                10
+                            ],
+                            "endDate": [
+                                2026,
+                                2,
+                                1
+                            ],
+                            "nameEn": "Semester 1b",
+                            "nameNl": "Semester 1b",
+                            "code": "TERM1B",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                }
+            ],
+            "sortIndex": 0
+        }
+    ]
+}

@@ -1,0 +1,291 @@
+{
+    "blocks": [
+        {
+            "id": "ba0a1110-73ae-438f-90f6-1b85676d4ace",
+            "yearOfStudy": 3,
+            "specializationId": null,
+            "specializationTitleEn": null,
+            "specializationTitleNl": null,
+            "programCode": "MILET42",
+            "programTitleEn": "Minor Culture and Cognition",
+            "programTitleNl": "Minor Culture and Cognition",
+            "programId": "f5a65c2c-2667-47ac-844c-c2530fdbe301",
+            "programOfficial": true,
+            "remarksEn": "Students can follow the complete minor of 30 ECTS (blocks 1a/1b) or 15 ECTS (block 1a). \nThe courses in the second block build on the first block. Students can register via Progress. \nNOTE: Students following the complete minor have precedence when enrolling. \nFor more information please contact the coordinator: Dr. Wah a.wah.laborde@rug.nl.",
+            "remarksNl": "Students can follow the complete minor of 30 ECTS (blocks 1a/1b) or 15 ECTS (block 1a). \nThe courses in the second block build on the first block. Students can register via Progress. \nNOTE: Students following the complete minor have precedence when enrolling. \nFor more information please contact the coordinator: Dr. Wah a.wah.laborde@rug.nl.",
+            "entries": [
+                {
+                    "id": "b1b867fa-fd86-4365-b98b-224d614a1a56",
+                    "type": "REQUIRED",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": null,
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "6565a8d1-0c64-4611-a27f-4206a9c3491c",
+                        "course": {
+                            "id": "761e1af4-2604-41e8-91fa-c5b0878af864",
+                            "code": "LBA029B05",
+                            "titleEn": "Biology of Cognition",
+                            "titleNl": "Biology of Cognition",
+                            "hours": 4,
+                            "credits": 5.00,
+                            "draft": false
+                        },
+                        "offeringCode": "LBA029B05.2025-2026.1",
+                        "language": [
+                            "ENGLISH"
+                        ],
+                        "term": {
+                            "id": "f5206bef-1219-4c39-b46b-478fb3d8e2dd",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1A"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                9,
+                                1
+                            ],
+                            "endDate": [
+                                2025,
+                                11,
+                                9
+                            ],
+                            "nameEn": "Semester 1a",
+                            "nameNl": "Semester 1a",
+                            "code": "TERM1A",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                },
+                {
+                    "id": "f6eaced3-8115-4d97-8461-de580f180850",
+                    "type": "REQUIRED",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": null,
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "7d1a1347-f5a5-4b9d-bb3c-ea6615111167",
+                        "course": {
+                            "id": "c430cb53-758a-4cd8-94d1-75b695afbe99",
+                            "code": "LBA020B05",
+                            "titleEn": "Narratives We Live By",
+                            "titleNl": "Narratives We Live By",
+                            "hours": 4,
+                            "credits": 5.00,
+                            "draft": false
+                        },
+                        "offeringCode": "LBA020B05.2025-2026.1",
+                        "language": [
+                            "ENGLISH"
+                        ],
+                        "term": {
+                            "id": "81e2f99c-fd39-4510-b210-89de47ddbdde",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1B"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                11,
+                                10
+                            ],
+                            "endDate": [
+                                2026,
+                                2,
+                                1
+                            ],
+                            "nameEn": "Semester 1b",
+                            "nameNl": "Semester 1b",
+                            "code": "TERM1B",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                },
+                {
+                    "id": "6e389b9f-02f2-419b-866f-c6eb12ba9045",
+                    "type": "REQUIRED",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": null,
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "96953b59-4aca-41e5-8b6a-2b2dfa976338",
+                        "course": {
+                            "id": "bf0055fe-6cc0-4300-9b53-bdd5d05aad25",
+                            "code": "LBA037B05",
+                            "titleEn": "Knowledge, Signs, and Meaning",
+                            "titleNl": "Knowledge, Signs, and Meaning",
+                            "hours": 4,
+                            "credits": 5.00,
+                            "draft": false
+                        },
+                        "offeringCode": "LBA037B05.2025-2026.1",
+                        "language": [
+                            "ENGLISH"
+                        ],
+                        "term": {
+                            "id": "81e2f99c-fd39-4510-b210-89de47ddbdde",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1B"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                11,
+                                10
+                            ],
+                            "endDate": [
+                                2026,
+                                2,
+                                1
+                            ],
+                            "nameEn": "Semester 1b",
+                            "nameNl": "Semester 1b",
+                            "code": "TERM1B",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                },
+                {
+                    "id": "97e8e871-9338-4c8b-854c-c5f0c3b0113c",
+                    "type": "REQUIRED",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": null,
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "7de4e7a2-4e93-4e30-a324-2f063073f1bc",
+                        "course": {
+                            "id": "beb0077b-87ff-4040-9b79-e76caf6bfdc6",
+                            "code": "LBA017B10",
+                            "titleEn": "The Evolution Of Human Culture",
+                            "titleNl": "The Evolution Of Human Culture",
+                            "hours": 4,
+                            "credits": 10.00,
+                            "draft": false
+                        },
+                        "offeringCode": "LBA017B10.2025-2026.1",
+                        "language": [
+                            "ENGLISH"
+                        ],
+                        "term": {
+                            "id": "f5206bef-1219-4c39-b46b-478fb3d8e2dd",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1A"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                9,
+                                1
+                            ],
+                            "endDate": [
+                                2025,
+                                11,
+                                9
+                            ],
+                            "nameEn": "Semester 1a",
+                            "nameNl": "Semester 1a",
+                            "code": "TERM1A",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                },
+                {
+                    "id": "35e5956e-39e8-4f80-a9b3-e127ca676e45",
+                    "type": "REQUIRED",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": null,
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "afe83b8b-f5ae-4cac-903e-5d154300166e",
+                        "course": {
+                            "id": "13557fb7-3cfe-44e6-9ae6-073da474fb0b",
+                            "code": "LBA026B05",
+                            "titleEn": "Art and Cognition",
+                            "titleNl": "Art and Cognition",
+                            "hours": 4,
+                            "credits": 5.00,
+                            "draft": false
+                        },
+                        "offeringCode": "LBA026B05.2025-2026.1",
+                        "language": [
+                            "ENGLISH"
+                        ],
+                        "term": {
+                            "id": "81e2f99c-fd39-4510-b210-89de47ddbdde",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1B"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                11,
+                                10
+                            ],
+                            "endDate": [
+                                2026,
+                                2,
+                                1
+                            ],
+                            "nameEn": "Semester 1b",
+                            "nameNl": "Semester 1b",
+                            "code": "TERM1B",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                }
+            ],
+            "sortIndex": 0
+        }
+    ]
+}

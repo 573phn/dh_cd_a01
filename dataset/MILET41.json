@@ -1,0 +1,669 @@
+{
+    "blocks": [
+        {
+            "id": "bf70c736-668d-4530-aa1a-2d76cf892988",
+            "yearOfStudy": 3,
+            "specializationId": null,
+            "specializationTitleEn": null,
+            "specializationTitleNl": null,
+            "programCode": "MILET41",
+            "programTitleEn": "Minor Development Studies",
+            "programTitleNl": "Minor Development Studies",
+            "programId": "0cac80be-00c7-4c2a-ab65-817cabfc4aab",
+            "programOfficial": true,
+            "remarksEn": "For more information about this minor you can contact the coordinator via minor-development-studies@rug.nl.",
+            "remarksNl": "For more information about this minor you can contact the coordinator via minor-development-studies@rug.nl.",
+            "entries": [
+                {
+                    "id": "888a3ee7-dc13-4f45-993e-53f8d989eb95",
+                    "type": "OPTIONAL",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": null,
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "1ddeefda-cc21-4e57-ba8b-c04282d62963",
+                        "course": {
+                            "id": "d6e18f39-a92b-4baa-b9f6-231e68190092",
+                            "code": "CFMINGS002",
+                            "titleEn": "Critical Wellbeing Studies: Narratives from the South",
+                            "titleNl": "",
+                            "hours": 3,
+                            "credits": 5.00,
+                            "draft": false
+                        },
+                        "offeringCode": "CFMINGS002.2025-2026.1",
+                        "language": [
+                            "ENGLISH"
+                        ],
+                        "term": {
+                            "id": "f5206bef-1219-4c39-b46b-478fb3d8e2dd",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1A"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                9,
+                                1
+                            ],
+                            "endDate": [
+                                2025,
+                                11,
+                                9
+                            ],
+                            "nameEn": "Semester 1a",
+                            "nameNl": "Semester 1a",
+                            "code": "TERM1A",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                },
+                {
+                    "id": "25f444a1-b9d7-4866-8c1a-24261c10b033",
+                    "type": "OPTIONAL",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": null,
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "90458d9a-6c80-478d-86eb-6b861f21f3b4",
+                        "course": {
+                            "id": "d85fceef-2ebd-4c88-b3d7-3b2833a59c53",
+                            "code": "GEPOPDEV",
+                            "titleEn": "Population and Development",
+                            "titleNl": "Population and Development",
+                            "hours": 4,
+                            "credits": 5.00,
+                            "draft": false
+                        },
+                        "offeringCode": "GEPOPDEV.2025-2026.1",
+                        "language": [
+                            "ENGLISH"
+                        ],
+                        "term": {
+                            "id": "81e2f99c-fd39-4510-b210-89de47ddbdde",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1B"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                11,
+                                10
+                            ],
+                            "endDate": [
+                                2026,
+                                2,
+                                1
+                            ],
+                            "nameEn": "Semester 1b",
+                            "nameNl": "Semester 1b",
+                            "code": "TERM1B",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                },
+                {
+                    "id": "8033e927-ad3c-45c2-aaa9-861c28ff681a",
+                    "type": "OPTIONAL",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": null,
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "50222a77-b0ef-47a0-8d45-a72b98ed77c9",
+                        "course": {
+                            "id": "3b0592ad-35e3-4c35-aaae-072e3145f14c",
+                            "code": "SOBA904",
+                            "titleEn": "Social and institutional change",
+                            "titleNl": "Social and institutional change",
+                            "hours": -1,
+                            "credits": 5.00,
+                            "draft": false
+                        },
+                        "offeringCode": "SOBA904.2025-2026.1",
+                        "language": [
+                            "ENGLISH"
+                        ],
+                        "term": {
+                            "id": "f5206bef-1219-4c39-b46b-478fb3d8e2dd",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1A"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                9,
+                                1
+                            ],
+                            "endDate": [
+                                2025,
+                                11,
+                                9
+                            ],
+                            "nameEn": "Semester 1a",
+                            "nameNl": "Semester 1a",
+                            "code": "TERM1A",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                },
+                {
+                    "id": "dea50bf9-1b5c-4088-afa2-9ce75d70d89f",
+                    "type": "OPTIONAL",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": null,
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "24fe93b5-fd78-4ed1-ba58-5e43bba046bb",
+                        "course": {
+                            "id": "dec308c9-2d7c-40f5-b2e8-d555b6d33aaa",
+                            "code": "LBA025B05",
+                            "titleEn": "Ethnicity, Culture and Politics",
+                            "titleNl": "Ethnicity, Culture and Politics",
+                            "hours": 4,
+                            "credits": 5.00,
+                            "draft": false
+                        },
+                        "offeringCode": "LBA025B05.2025-2026.1",
+                        "language": [
+                            "ENGLISH"
+                        ],
+                        "term": {
+                            "id": "81e2f99c-fd39-4510-b210-89de47ddbdde",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1B"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                11,
+                                10
+                            ],
+                            "endDate": [
+                                2026,
+                                2,
+                                1
+                            ],
+                            "nameEn": "Semester 1b",
+                            "nameNl": "Semester 1b",
+                            "code": "TERM1B",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                },
+                {
+                    "id": "1c59e79c-5141-4d36-99e6-f2e305dada92",
+                    "type": "REQUIRED",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": null,
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "b0dd903d-b5d5-4560-bc53-31f50616f353",
+                        "course": {
+                            "id": "a227371d-edac-4bf8-8823-4dc54554d891",
+                            "code": "LBA038B05",
+                            "titleEn": "Rethinking Global Inequality",
+                            "titleNl": "Rethinking Global Inequality",
+                            "hours": 4,
+                            "credits": 5.00,
+                            "draft": false
+                        },
+                        "offeringCode": "LBA038B05.2025-2026.1",
+                        "language": [
+                            "ENGLISH"
+                        ],
+                        "term": {
+                            "id": "f5206bef-1219-4c39-b46b-478fb3d8e2dd",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1A"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                9,
+                                1
+                            ],
+                            "endDate": [
+                                2025,
+                                11,
+                                9
+                            ],
+                            "nameEn": "Semester 1a",
+                            "nameNl": "Semester 1a",
+                            "code": "TERM1A",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                },
+                {
+                    "id": "509e52e4-351c-40bb-9254-1390f5d39514",
+                    "type": "OPTIONAL",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": null,
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "7ee7054d-2f46-4417-b4a2-21f35091acbb",
+                        "course": {
+                            "id": "ebe64539-2606-46ec-bf99-0462925c5e59",
+                            "code": "EBB921B05",
+                            "titleEn": "Global Development Studies",
+                            "titleNl": "Global Development Studies",
+                            "hours": 4,
+                            "credits": 5.00,
+                            "draft": false
+                        },
+                        "offeringCode": "EBB921B05.2025-2026.1",
+                        "language": [
+                            "ENGLISH"
+                        ],
+                        "term": {
+                            "id": "81e2f99c-fd39-4510-b210-89de47ddbdde",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1B"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                11,
+                                10
+                            ],
+                            "endDate": [
+                                2026,
+                                2,
+                                1
+                            ],
+                            "nameEn": "Semester 1b",
+                            "nameNl": "Semester 1b",
+                            "code": "TERM1B",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                },
+                {
+                    "id": "4b3b493f-8d7d-4d37-bde0-309d016c2156",
+                    "type": "OPTIONAL",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": null,
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "7754c9f3-923e-4c6d-a866-005db3bb3b34",
+                        "course": {
+                            "id": "0e1f09c4-6992-42c2-bdf1-446b3511904f",
+                            "code": "THMIN-CC5",
+                            "titleEn": "Climate Change, End Times and Sustainable Futures",
+                            "titleNl": "Climate Change, End Times and Sustainable Futures",
+                            "hours": -1,
+                            "credits": 5.00,
+                            "draft": false
+                        },
+                        "offeringCode": "THMIN-CC5.2025-2026.99",
+                        "language": [
+                            "ENGLISH"
+                        ],
+                        "term": {
+                            "id": "81e2f99c-fd39-4510-b210-89de47ddbdde",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1B"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                11,
+                                10
+                            ],
+                            "endDate": [
+                                2026,
+                                2,
+                                1
+                            ],
+                            "nameEn": "Semester 1b",
+                            "nameNl": "Semester 1b",
+                            "code": "TERM1B",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                },
+                {
+                    "id": "cf64ae14-efb9-4327-84c5-32cf6a761ddc",
+                    "type": "OPTIONAL",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": null,
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "9247a7a7-7d66-482a-bd06-0d8010ee105d",
+                        "course": {
+                            "id": "d9c2483e-8546-4e91-9d43-a898bc3959b4",
+                            "code": "GEMIGRDEV",
+                            "titleEn": "Migration and Development",
+                            "titleNl": "Migration and Development",
+                            "hours": 4,
+                            "credits": 10.00,
+                            "draft": false
+                        },
+                        "offeringCode": "GEMIGRDEV.2025-2026.1",
+                        "language": [
+                            "ENGLISH"
+                        ],
+                        "term": {
+                            "id": "f5206bef-1219-4c39-b46b-478fb3d8e2dd",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1A"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                9,
+                                1
+                            ],
+                            "endDate": [
+                                2025,
+                                11,
+                                9
+                            ],
+                            "nameEn": "Semester 1a",
+                            "nameNl": "Semester 1a",
+                            "code": "TERM1A",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                },
+                {
+                    "id": "dd291a54-1695-4319-9d21-5794310d2b77",
+                    "type": "OPTIONAL",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": null,
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "ae3bd0e8-daa1-4c19-90a3-7b50ed511cf4",
+                        "course": {
+                            "id": "3c99e622-06aa-4a25-b1ff-3cf539f4b608",
+                            "code": "WBEE001-05",
+                            "titleEn": "Environment and Development",
+                            "titleNl": "Environment and Development",
+                            "hours": -1,
+                            "credits": 5.00,
+                            "draft": false
+                        },
+                        "offeringCode": "WBEE001-05.2025-2026.1",
+                        "language": [
+                            "ENGLISH"
+                        ],
+                        "term": {
+                            "id": "f5206bef-1219-4c39-b46b-478fb3d8e2dd",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1A"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                9,
+                                1
+                            ],
+                            "endDate": [
+                                2025,
+                                11,
+                                9
+                            ],
+                            "nameEn": "Semester 1a",
+                            "nameNl": "Semester 1a",
+                            "code": "TERM1A",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                },
+                {
+                    "id": "a2e927bb-887f-4768-8820-6cb723dc2418",
+                    "type": "OPTIONAL",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": null,
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "e6948cf8-a3cb-47e3-881d-92b04c6630d1",
+                        "course": {
+                            "id": "e2d1a630-be71-481f-90cd-70a22f242dda",
+                            "code": "LYX164B05",
+                            "titleEn": "Topical Themes in Development Studies",
+                            "titleNl": "Topical Themes in Development Studies",
+                            "hours": 3,
+                            "credits": 5.00,
+                            "draft": false
+                        },
+                        "offeringCode": "LYX164B05.2025-2026.1",
+                        "language": [
+                            "ENGLISH"
+                        ],
+                        "term": {
+                            "id": "81e2f99c-fd39-4510-b210-89de47ddbdde",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1B"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                11,
+                                10
+                            ],
+                            "endDate": [
+                                2026,
+                                2,
+                                1
+                            ],
+                            "nameEn": "Semester 1b",
+                            "nameNl": "Semester 1b",
+                            "code": "TERM1B",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                },
+                {
+                    "id": "ff59bb93-7268-4831-ba84-d125a950711a",
+                    "type": "OPTIONAL",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": null,
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "27d0da11-fc44-49d9-9ff3-2ffe9e0770ad",
+                        "course": {
+                            "id": "c0a39ed1-ad2d-46d5-84be-7db6cd8d233b",
+                            "code": "CFMINGS001",
+                            "titleEn": "Introduction to Decolonization Theories",
+                            "titleNl": "",
+                            "hours": 3,
+                            "credits": 5.00,
+                            "draft": false
+                        },
+                        "offeringCode": "CFMINGS001.2025-2026.1",
+                        "language": [
+                            "ENGLISH"
+                        ],
+                        "term": {
+                            "id": "f5206bef-1219-4c39-b46b-478fb3d8e2dd",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1A"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                9,
+                                1
+                            ],
+                            "endDate": [
+                                2025,
+                                11,
+                                9
+                            ],
+                            "nameEn": "Semester 1a",
+                            "nameNl": "Semester 1a",
+                            "code": "TERM1A",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                },
+                {
+                    "id": "729304ed-859b-4c55-9b47-7c762fd57d84",
+                    "type": "OPTIONAL",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": null,
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "a4209157-4f4d-4db4-a142-4ded47c0d749",
+                        "course": {
+                            "id": "05635048-18ae-4766-bdf1-5602381442e4",
+                            "code": "LBA039B05",
+                            "titleEn": "Aid, Trade and Beyond",
+                            "titleNl": "Aid, Trade and Beyond",
+                            "hours": 2,
+                            "credits": 5.00,
+                            "draft": false
+                        },
+                        "offeringCode": "LBA039B05.2025-2026.1",
+                        "language": [
+                            "ENGLISH"
+                        ],
+                        "term": {
+                            "id": "81e2f99c-fd39-4510-b210-89de47ddbdde",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1B"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                11,
+                                10
+                            ],
+                            "endDate": [
+                                2026,
+                                2,
+                                1
+                            ],
+                            "nameEn": "Semester 1b",
+                            "nameNl": "Semester 1b",
+                            "code": "TERM1B",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                }
+            ],
+            "sortIndex": 0
+        }
+    ]
+}

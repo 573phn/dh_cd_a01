@@ -1,0 +1,183 @@
+{
+    "blocks": [
+        {
+            "id": "c8ab502c-d916-4083-8191-cc8f513bb184",
+            "yearOfStudy": 3,
+            "specializationId": null,
+            "specializationTitleEn": null,
+            "specializationTitleNl": null,
+            "programCode": "MILET49",
+            "programTitleEn": "Minor Rhetorics",
+            "programTitleNl": "Minor Rhetorics",
+            "programId": "e5c01a55-4f7a-4d6b-a37d-f427134ddb66",
+            "programOfficial": true,
+            "remarksEn": null,
+            "remarksNl": null,
+            "entries": [
+                {
+                    "id": "1942458e-f46a-4f23-b885-91e96185d01a",
+                    "type": "REQUIRED",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": null,
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "f769c4e4-dd0a-47c5-b73e-603b71157255",
+                        "course": {
+                            "id": "7fa8d170-4ea9-4887-82a2-a420f3b6d436",
+                            "code": "LMR001B10",
+                            "titleEn": "Rhetorics of Politics and Media",
+                            "titleNl": "Rhetorics of Politics and Media",
+                            "hours": -1,
+                            "credits": 10.00,
+                            "draft": false
+                        },
+                        "offeringCode": "LMR001B10.2025-2026.1",
+                        "language": [
+                            "ENGLISH"
+                        ],
+                        "term": {
+                            "id": "81e2f99c-fd39-4510-b210-89de47ddbdde",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1B"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                11,
+                                10
+                            ],
+                            "endDate": [
+                                2026,
+                                2,
+                                1
+                            ],
+                            "nameEn": "Semester 1b",
+                            "nameNl": "Semester 1b",
+                            "code": "TERM1B",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                },
+                {
+                    "id": "aecac97f-7f77-40e7-bf65-519890fcadf1",
+                    "type": "REQUIRED",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": null,
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "06b2cb7a-b3c1-4251-9606-98663a777933",
+                        "course": {
+                            "id": "ccdbc291-c2ae-437d-abf2-16e84fad1eb6",
+                            "code": "LMR002B10",
+                            "titleEn": "Rhetoric Lab",
+                            "titleNl": "Rhetoric Lab",
+                            "hours": -1,
+                            "credits": 10.00,
+                            "draft": false
+                        },
+                        "offeringCode": "LMR002B10.2025-2026.1",
+                        "language": [
+                            "ENGLISH"
+                        ],
+                        "term": {
+                            "id": "8dc45cc3-7830-4f50-95ce-ee7a515927fe",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                9,
+                                1
+                            ],
+                            "endDate": [
+                                2026,
+                                2,
+                                1
+                            ],
+                            "nameEn": "Semester 1",
+                            "nameNl": "Semester 1",
+                            "code": "TERM1",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                },
+                {
+                    "id": "a1db0cd1-6cfd-4189-acac-0efe7375b163",
+                    "type": "REQUIRED",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": null,
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "9fbd330e-aa33-4de3-b2bf-dc4c149c52bd",
+                        "course": {
+                            "id": "740861e3-9cce-4a5a-9e11-3fb90eae4e1a",
+                            "code": "LMR003B10",
+                            "titleEn": "Secrets of Rhetoric",
+                            "titleNl": "Secrets of Rhetoric",
+                            "hours": 4,
+                            "credits": 10.00,
+                            "draft": false
+                        },
+                        "offeringCode": "LMR003B10.2025-2026.1",
+                        "language": [
+                            "ENGLISH"
+                        ],
+                        "term": {
+                            "id": "f5206bef-1219-4c39-b46b-478fb3d8e2dd",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1A"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                9,
+                                1
+                            ],
+                            "endDate": [
+                                2025,
+                                11,
+                                9
+                            ],
+                            "nameEn": "Semester 1a",
+                            "nameNl": "Semester 1a",
+                            "code": "TERM1A",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                }
+            ],
+            "sortIndex": 0
+        }
+    ]
+}

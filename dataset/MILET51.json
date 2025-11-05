@@ -1,0 +1,183 @@
+{
+    "blocks": [
+        {
+            "id": "37aa4a94-bd82-495a-8f24-b46b0ac959cc",
+            "yearOfStudy": 0,
+            "specializationId": null,
+            "specializationTitleEn": null,
+            "specializationTitleNl": null,
+            "programCode": "MILET51",
+            "programTitleEn": "Minor The Mirror of Myth",
+            "programTitleNl": "Minor The Mirror of Myth",
+            "programId": "e88bd0f3-a1e1-4537-ae96-15407cdb1d8b",
+            "programOfficial": true,
+            "remarksEn": null,
+            "remarksNl": null,
+            "entries": [
+                {
+                    "id": "9940430d-708a-4321-ac2c-a62f57100608",
+                    "type": "REQUIRED",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": null,
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "99524347-2645-40e1-ba06-a0b8dbdcccc1",
+                        "course": {
+                            "id": "572521a5-7f0a-4046-8e76-ba0504f39a40",
+                            "code": "LQM004B05",
+                            "titleEn": "The Mirror of Myth: Stories",
+                            "titleNl": "The Mirror of Myth: Stories",
+                            "hours": 4,
+                            "credits": 5.00,
+                            "draft": false
+                        },
+                        "offeringCode": "LQM004B05.2025-2026.1",
+                        "language": [
+                            "ENGLISH"
+                        ],
+                        "term": {
+                            "id": "81e2f99c-fd39-4510-b210-89de47ddbdde",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1B"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                11,
+                                10
+                            ],
+                            "endDate": [
+                                2026,
+                                2,
+                                1
+                            ],
+                            "nameEn": "Semester 1b",
+                            "nameNl": "Semester 1b",
+                            "code": "TERM1B",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                },
+                {
+                    "id": "d9371327-898d-46ff-89a1-09c717a837d9",
+                    "type": "REQUIRED",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": null,
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "bd8ec8d4-df72-43eb-b5b3-206eaec16dd0",
+                        "course": {
+                            "id": "8177fc6d-607d-497e-bb9b-053928f1a6e2",
+                            "code": "THMIN-MMT",
+                            "titleEn": "The Mirror of Myth; Theories",
+                            "titleNl": "The Mirror of Myth; Theories",
+                            "hours": 0,
+                            "credits": 5.00,
+                            "draft": false
+                        },
+                        "offeringCode": "THMIN-MMT.2025-2026.1",
+                        "language": [
+                            "ENGLISH"
+                        ],
+                        "term": {
+                            "id": "81e2f99c-fd39-4510-b210-89de47ddbdde",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1B"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                11,
+                                10
+                            ],
+                            "endDate": [
+                                2026,
+                                2,
+                                1
+                            ],
+                            "nameEn": "Semester 1b",
+                            "nameNl": "Semester 1b",
+                            "code": "TERM1B",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                },
+                {
+                    "id": "d18c5d02-dd2c-43dc-85f5-742810dd071a",
+                    "type": "REQUIRED",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": null,
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "45da713f-b368-4569-902a-cef1a306de89",
+                        "course": {
+                            "id": "1a4e4a87-b3d4-4e39-943c-492989f4869d",
+                            "code": "LQM005B05",
+                            "titleEn": "The Mirror of Myth: Functions",
+                            "titleNl": "The Mirror of Myth: Functions",
+                            "hours": 2,
+                            "credits": 5.00,
+                            "draft": false
+                        },
+                        "offeringCode": "LQM005B05.2025-2026.1",
+                        "language": [
+                            "ENGLISH"
+                        ],
+                        "term": {
+                            "id": "81e2f99c-fd39-4510-b210-89de47ddbdde",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1B"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                11,
+                                10
+                            ],
+                            "endDate": [
+                                2026,
+                                2,
+                                1
+                            ],
+                            "nameEn": "Semester 1b",
+                            "nameNl": "Semester 1b",
+                            "code": "TERM1B",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                }
+            ],
+            "sortIndex": 0
+        }
+    ]
+}

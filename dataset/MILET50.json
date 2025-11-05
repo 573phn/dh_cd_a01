@@ -1,0 +1,237 @@
+{
+    "blocks": [
+        {
+            "id": "46c29a6d-00fc-4e56-906b-0af439617fcc",
+            "yearOfStudy": 3,
+            "specializationId": null,
+            "specializationTitleEn": null,
+            "specializationTitleNl": null,
+            "programCode": "MILET50",
+            "programTitleEn": "Minor Gender and Diversity in Science, Society and Culture",
+            "programTitleNl": "Minor Gender and Diversity in Science, Society and Culture",
+            "programId": "0051efdb-00d4-4b81-8e68-c8449489339d",
+            "programOfficial": false,
+            "remarksEn": null,
+            "remarksNl": null,
+            "entries": [
+                {
+                    "id": "3c65f6cb-f580-4f35-9fde-2cbe03e67362",
+                    "type": "OPTIONAL",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": null,
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "23f5da9c-c427-40b1-b293-f1a265c437df",
+                        "course": {
+                            "id": "1bba2a57-1998-42c5-bc75-13db05d25d6d",
+                            "code": "LMG003B05",
+                            "titleEn": "Gender and Sexuality",
+                            "titleNl": "Gender and Sexuality",
+                            "hours": 4,
+                            "credits": 5.00,
+                            "draft": false
+                        },
+                        "offeringCode": "LMG003B05.2025-2026.1",
+                        "language": [
+                            "ENGLISH"
+                        ],
+                        "term": {
+                            "id": "81e2f99c-fd39-4510-b210-89de47ddbdde",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1B"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                11,
+                                10
+                            ],
+                            "endDate": [
+                                2026,
+                                2,
+                                1
+                            ],
+                            "nameEn": "Semester 1b",
+                            "nameNl": "Semester 1b",
+                            "code": "TERM1B",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                },
+                {
+                    "id": "7ae889df-4da9-42d0-bb09-33b2af0ee5a1",
+                    "type": "OPTIONAL",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": null,
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "3ecdecb2-7abe-4b39-bca8-f2938d6408fa",
+                        "course": {
+                            "id": "b95eae71-fdaa-490c-8e8f-dfd5af31ae3d",
+                            "code": "LMG001B10",
+                            "titleEn": "Theories of Gender and Intersectionality",
+                            "titleNl": "Theories of Gender and Intersectionality",
+                            "hours": 6,
+                            "credits": 10.00,
+                            "draft": false
+                        },
+                        "offeringCode": "LMG001B10.2025-2026.1",
+                        "language": [
+                            "ENGLISH"
+                        ],
+                        "term": {
+                            "id": "f5206bef-1219-4c39-b46b-478fb3d8e2dd",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1A"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                9,
+                                1
+                            ],
+                            "endDate": [
+                                2025,
+                                11,
+                                9
+                            ],
+                            "nameEn": "Semester 1a",
+                            "nameNl": "Semester 1a",
+                            "code": "TERM1A",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                },
+                {
+                    "id": "17b40b1c-b7c4-4b59-aca0-d8d4173734db",
+                    "type": "OPTIONAL",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": null,
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "960b4c42-0e5d-4650-906c-f0b9f98e7e5f",
+                        "course": {
+                            "id": "02077e44-9887-49f5-a443-616319304b9c",
+                            "code": "LMG005B05",
+                            "titleEn": "Researching Gender and Diversity",
+                            "titleNl": "Researching Gender and Diversity",
+                            "hours": 4,
+                            "credits": 5.00,
+                            "draft": false
+                        },
+                        "offeringCode": "LMG005B05.2025-2026.1",
+                        "language": [
+                            "ENGLISH"
+                        ],
+                        "term": {
+                            "id": "f5206bef-1219-4c39-b46b-478fb3d8e2dd",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1A"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                9,
+                                1
+                            ],
+                            "endDate": [
+                                2025,
+                                11,
+                                9
+                            ],
+                            "nameEn": "Semester 1a",
+                            "nameNl": "Semester 1a",
+                            "code": "TERM1A",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                },
+                {
+                    "id": "b0071d7f-f954-4a4e-bdb7-91e03f8431d8",
+                    "type": "REQUIRED",
+                    "customTypeEn": "",
+                    "customTypeNl": "",
+                    "groupLetter": null,
+                    "sortIndex": 0,
+                    "courseOffering": {
+                        "id": "8509b9a4-0cd2-4178-a86a-a6fb7e77e2b0",
+                        "course": {
+                            "id": "e7d56365-de25-4016-ae88-ec771c86f0b4",
+                            "code": "LMG006B10",
+                            "titleEn": "Gender and Diversity in the Workplace",
+                            "titleNl": "Gender and Diversity in the Workplace",
+                            "hours": 6,
+                            "credits": 10.00,
+                            "draft": false
+                        },
+                        "offeringCode": "LMG006B10.2025-2026.1",
+                        "language": [
+                            "ENGLISH"
+                        ],
+                        "term": {
+                            "id": "81e2f99c-fd39-4510-b210-89de47ddbdde",
+                            "orgUnit": {
+                                "id": "0f3ff37e-8d4a-437e-a32a-1bee94492552",
+                                "code": "rug",
+                                "titleEn": "University of Groningen",
+                                "titleNl": "Rijksuniversiteit Groningen",
+                                "ouClass": "UNIVERSITY",
+                                "parent": null
+                            },
+                            "ugTerms": [
+                                "TERM1B"
+                            ],
+                            "academicYear": "2025-2026",
+                            "startDate": [
+                                2025,
+                                11,
+                                10
+                            ],
+                            "endDate": [
+                                2026,
+                                2,
+                                1
+                            ],
+                            "nameEn": "Semester 1b",
+                            "nameNl": "Semester 1b",
+                            "code": "TERM1B",
+                            "facultySpecific": false
+                        }
+                    },
+                    "dummy": null
+                }
+            ],
+            "sortIndex": 0
+        }
+    ]
+}
